@@ -2,7 +2,7 @@
 
 Static Resource Storage
 
-![Cover](https://raw.githubusercontent.com/FuseLeaf/asset-reservoir/refs/heads/main/cover.png)
+![Cover](https://cdn.jsdelivr.net/gh/FuseLeaf/asset-reservoir@main/cover.webp)
 
 ## Notice
 
